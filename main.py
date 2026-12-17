@@ -47,6 +47,16 @@ def validate(line: str) -> None:
             raise ValueError(f"entry lost a required beat: {beat!r}")
     if not line.endswith("emotional-support dependencies."):
         raise ValueError("entry must end on the punchline")
+    # Tightness is part of the brief: one breath, no sag after the turn.
+    # Cap the word count and allow exactly one colon, the hinge between
+    # the plea and the absurd bill that follows it.
+    words = line.split(" ")
+    if len(words) > 20:
+        raise ValueError(f"entry is {len(words)} words; keep it to 20 or fewer")
+    if line.count(":") != 1:
+        raise ValueError("entry must keep its single colon hinge")
+    if line.count(".") != 1:
+        raise ValueError("entry must be one sentence ending in one full stop")
     line.encode("utf-8")  # gate requires UTF-8 text
 
 

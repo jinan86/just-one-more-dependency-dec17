@@ -18,7 +18,9 @@ tiny helper package, the absurd install bloat that trails behind it, and
 a punchline that lands last with nothing sagging after it. Validation
 guards each beat — the plea, the 9-byte helper, the left-pad, the 400 MB,
 and the closing punchline — so a careless edit cannot flatten the joke
-into a generic remark about packages.
+into a generic remark about packages. It also caps the line at twenty
+words, one colon hinge, and one sentence, because the brief rewards a
+line that reads cleanly in a single pass with nothing after the turn.
 
 Run it with:
 
